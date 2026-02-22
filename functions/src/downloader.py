@@ -1,5 +1,6 @@
 import requests
 import io
+import os
 
 def download_file(filepath):
   headers = {'User-Agent': 'Mozilla/5.0'}
@@ -8,9 +9,10 @@ def download_file(filepath):
   pdf_obj = io.BytesIO(response.content)
   pdf_obj.seek(0)
   filename = filepath.split('/')[-1].split("?")[0]
+  local_filepath = os.path.join('/tmp', filename)
 
-  with open(filename, 'wb') as f:
+  with open(local_filepath, 'wb') as f:
     f.write(pdf_obj.getbuffer())
   
-  return filename
+  return local_filepath
 

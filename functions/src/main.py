@@ -1,7 +1,7 @@
 import json
-from downloader import download_file
-from extractor.text_extractor import extract_text
-from detector import detect
+from .downloader import download_file
+from .extractor.text_extractor import extract_text
+from .detector import detect
 
 def handler(event, context):
     try:
