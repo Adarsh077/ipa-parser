@@ -1,0 +1,170 @@
+{
+  "info": {
+    "_postman_id": "52ac0053-21b3-43f7-a7a8-0ded06ed8466",
+    "name": "Insurances",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Insurances",
+      "id": "0583855e-d0df-48c3-ad9d-703a641b1b8f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"filename\": \"adarsh-senghani.pdf\",\n    \"filepath\": \"insurances/adarsh-senghani-4.pdf\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseurl}}/insurances",
+          "host": [
+            "{{baseurl}}"
+          ],
+          "path": [
+            "insurances"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Insurances",
+      "id": "3ad149fb-aa4e-4a73-ac90-46957f59d56a",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseurl}}/insurances",
+          "host": [
+            "{{baseurl}}"
+          ],
+          "path": [
+            "insurances"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Parse Insurances",
+      "id": "9ba33e5b-71ab-4972-9cb4-01e5abd7141a",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"filepath\": \"https://franklin-ipa-dev.s3.ap-south-1.amazonaws.com/parth.pdf?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEG8aCmFwLXNvdXRoLTEiRzBFAiAnx2rZuiLInkaHGK9e4WfExaQHckEplM0Ay5h0DlPC0wIhANPDVh3yA4iuvmaENZRPbWI1EtPnw36u07pYtge1no5eKtIDCDgQAhoMMzYxNzE4MDk1NTQ0IgwXGfGwq8Zl9msDo1AqrwNQSKl4leVS7Cum2QBik0WuQpDlXChNS%2B7WwY8Vjt9fq%2BtgDsQn72np4VKk3r1TT4NgyHTadr8v3bLbNtVCEcsBHaWmabi5EstOVlA0t3ionNcprllKQ79JSQuEHddxeSYOVXu16XY3ShGBi7u7eSJUJ6Sj26HpGOjB4LhdVKNAaWWx5j%2BCbng%2Bedmquz1IZTtB4wsiMNEV5XBqOKajdKP7Re1AWdbPp0ARlGvvEh772QoCPOi%2Fcm3DELcBY%2BiiA6pR9OQa4mE4Aj8BEkGduSk8mOQEPUhTI0ODRXZvA1rc7bOUECyKoZTMeb9YjY%2BLx%2BZcgq21ca1w%2BWkI%2BK387dTdbGTjoMnEbx83ydoQGZiCeMCyQxL8gonJ06LPzS64aUDc7J9OjRDa5qydHhi7zhzpzd0%2Fzg8ihYfK20CG%2BwUgCuHXCP7ex9W2fgj8n8LG7BlQpeDGWWinqBvvDxo0b8znq3NXftjDgLYB0dGk8gZvw6iSomOGha8itfxfjS2yJbym3iGQCfXi3%2FH7%2F8s2f2HkxWj0ALmqUcvo0uXBMAZLwQyUU2Xu1JYt8N6XEUmuBTCRqdzLBjreAoxABSqkb0ExzZ8JHBn33%2BGn7QukA9sOGX8IBY3dqisSaOTYvim%2BR8%2FvGUkggfQ0%2FLthjR2xcc403N07tUFm11t2gqzgFLQMrIp5ZfkTiw2vC8obLbKaBQmZg3TersIGqsa6mOWRzVyHN8Hvr1Fmmqg7cQXjA9r1wL%2FhYIagay1cOU2%2BUqxJhZB%2FZ00f7BjWTVkE%2Bu7XxSbHlxi%2BEe%2Fhu7bseb811jyHCyhlUVuiyioQjXGlWNrjESQHfiiiEbzqiwDgIbR%2FXkEfFxHl9Z1kKXbHbXJQoNFTo7PMOM7urwvCbz%2F7b2lnUA86CArngbpykUEq%2BzHP8mZ5qThGzySbdK0Om7uIHDATcfPQejStXHQhzklG1be3uFu2um%2BlBkhRoJSqKLrZPT%2FZn2Omn9qjbaad%2FX8gno5AuMECr3UhruFLcNDSFEWa%2Fmkdg4C28%2FDAHpgO86sjfQALVq5egvkp&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAVIOAUD24GA3N2SCQ%2F20260126%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260126T071611Z&X-Amz-Expires=43200&X-Amz-SignedHeaders=host&X-Amz-Signature=a14071700afa8072b2df80f3bcdcd4aba6ae2a8ef30a7bda6418c738062bcf5e\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://pvf2hn2kjljiqdsxhro62wsine0kpxzv.lambda-url.ap-south-1.on.aws/",
+          "protocol": "https",
+          "host": [
+            "pvf2hn2kjljiqdsxhro62wsine0kpxzv",
+            "lambda-url",
+            "ap-south-1",
+            "on",
+            "aws"
+          ],
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "b5715434-a18c-4719-84ae-6626824bca79",
+          "name": "Parse Insurances",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"filepath\": \"https://franklin-ipa-dev.s3.ap-south-1.amazonaws.com/parth.pdf?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGEaCmFwLXNvdXRoLTEiSDBGAiEA2X97W4wgrpJzkHuWv39%2F1TJN2H5f4YKWMt6y6EJaP7sCIQC7WpP5%2BZCMvNP1fiQao5FWqXdgtah9ggzD7o%2BVzkLIcirSAwgqEAIaDDM2MTcxODA5NTU0NCIM6n51aEPNQFNP%2BwVcKq8DrZ16rkNro%2FQ28LdQ%2Ft%2BRV7lbY3hl6%2Fty1yZD9dnalFYZqDXeaOZrhW4xAfJBtQMqJMXcAJrTpIuk92MZsoYOSJsPGmOoSVE2zn3ySQXg3Tf1jbSscMW65UY4rENIrrUXCnKzlt7iPjljqeLdgzlwrCWBxAnJLBPQ6VKLi6HgwFMo5SLKJP2LqknW6fBHdx1B2cfyql9oneORRHyRonN7WRJjN8Ci3RmM355vNftlxnukjZBg7ACPsvXJskYkpkPl9tQAQXabcJPkMTO5fq440hXtCQGELacDcpH%2FnVlD9Ei7tju8dRoLAeT3riYzQPLF5pJpMr%2FrbM6y3ksOrQIySBE0tycxKscNbcQwBpVbdUdmmHlMKnvtKPupjMIL6HO1F99RTujsfN3vjPFu3%2FuzhwdCRLtsXC4PzHr8%2FyFqzsnhNx7wB18j11xJ2d5j25J77Gr3n%2BCOo7IRzn5%2Fu6EVNleF7KZ81cN2uW5jAMTbJt2sNzc9%2B4iueEWxv9f8QTYuqfx0ZoxvqVo5CB9SM7ssd3fNfWZ1j9wZ9847W9tDBtV5u3Gfm4M2ySRN4jnic68w3YDZywY63QIs3WRQNxiaLlJtrmp%2FpxNzBwtEgwFJ7AlKooN%2B53%2B6T1pGhaBGw%2BU0QOAlxDozJwYRo7TbYVBqvdO6V7TxB4md%2FvRY3XHu%2BjhhdRwXXI2G16HG%2Buvh7B4c2WhxmQPLgroLNnGu%2BVG3oJIa48eb%2BZ%2Bi3WgT1gthJNwuHLK77fHVykIRNiQr4yidC8DOwSMokb09bf1Q3hlpGyh8A%2Bo7tHJ1IoF9QMRWaysirJQxRHmdbBtgOyGFcgwCZQfQMjwHVd5tFqZ32nyFs18ymb9b4Hd1%2BVVlfR7AVknWvAM%2FudfA0uJSN5J8As7bZIS8XXHdLCCnZW0%2Fhx4nDDKc7z21wtmTVoABsvW0O%2FT22YEl6aSkOM3tXFaYK1RplkTEhJlY7Wepng9H%2BEMofDm1UfU9IfDTI2ThhWhXOelcFKcf4xW3E6iC6zEfEPSltlr%2BsuLwQ%2B3KhZJaY0MZt0FWDHeZ&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAVIOAUD24JLLHLPON%2F20260125%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260125T165829Z&X-Amz-Expires=43200&X-Amz-SignedHeaders=host&X-Amz-Signature=41e5e12da71ce6f39c77f0dfbac93fcb147bdc1788a6080ed2c4288368ce4189\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://pvf2hn2kjljiqdsxhro62wsine0kpxzv.lambda-url.ap-south-1.on.aws/",
+              "protocol": "https",
+              "host": [
+                "pvf2hn2kjljiqdsxhro62wsine0kpxzv",
+                "lambda-url",
+                "ap-south-1",
+                "on",
+                "aws"
+              ],
+              "path": [
+                ""
+              ]
+            }
+          },
+          "status": "Bad Gateway",
+          "code": 502,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sun, 25 Jan 2026 19:26:53 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "21"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-amzn-RequestId",
+              "value": "1de5a9fd-b18a-45cc-966d-8805e613df6a"
+            },
+            {
+              "key": "X-Amzn-Trace-Id",
+              "value": "Root=1-69766e7c-0a18c7637c878e116a14147f;Parent=22daf6d513b49bc8;Sampled=0;Lineage=1:47f05529:0"
+            }
+          ],
+          "cookie": [],
+          "responseTime": "2026-01-25T19:27:09.499Z",
+          "body": "Internal Server Error"
+        }
+      ]
+    }
+  ]
+}
